@@ -1,8 +1,11 @@
 # Enterprise IT Support Lab
 
-This repository documents my hands-on transition into corporate IT support through a structured 120-hour learning program.
+> **Status:** In Progress  
+> **Goal:** Become job-ready for an Entry-Level Enterprise IT Support Analyst role through a realistic simulated enterprise environment.
 
-The program focuses on the technical knowledge, troubleshooting methods, documentation practices, and customer support skills required for entry-level roles such as:
+This repository documents my hands-on transition into corporate IT support through a structured learning program focused on developing the technical, troubleshooting, documentation, and customer service skills required in an enterprise IT environment.
+
+The program is designed to prepare me for entry-level roles such as:
 
 - IT Service Desk Analyst
 - Tier 1 Help Desk Analyst
@@ -10,76 +13,119 @@ The program focuses on the technical knowledge, troubleshooting methods, documen
 - IT Support Specialist
 - Technical Support Analyst
 
-## Program Objective
+---
 
-My goal is to build practical experience supporting Windows users and enterprise environments while creating clear evidence of my technical growth.
+# Program Objective
 
-Each three-hour session includes:
+My goal is to build practical experience supporting Windows users and enterprise environments while creating clear evidence of my technical growth through hands-on labs, realistic support scenarios, and professional documentation.
 
-1. Concept study using free learning resources
-2. Guided demonstrations of relevant tools and processes
-3. A hands-on lab or simulated support ticket
-4. Technical documentation explaining what I completed and learned
-5. Interview preparation and career-focused reflection
+---
 
-## Technologies and Skills Covered
+# Simulated Enterprise Environment
 
-- Windows 10 and Windows 11 administration
+This project is built around a fictional company called **Northstar Solutions**, a 250-employee organization operating in a hybrid Microsoft enterprise environment.
+
+Throughout this program, I work in the role of a **Junior Enterprise IT Support Analyst**, completing realistic support tickets, performing hands-on labs, documenting troubleshooting steps, and learning the technologies commonly used in corporate IT departments.
+
+The simulated company includes:
+
+- Company profile
+- Department structure
+- Employee directory
+- Device inventory
+- Network infrastructure
+- IT environment
+- Help Desk team
+
+This environment provides realistic context for every lab and support scenario completed throughout the program.
+
+---
+
+# Technologies and Skills Covered
+
+- Windows 11 administration
 - Windows Command Prompt
 - PowerShell
-- Linux and Ubuntu through WSL
+- Linux (Ubuntu via WSL)
 - VirtualBox virtualization
 - Windows Server
 - Active Directory Domain Services
 - Group Policy
-- Microsoft 365 fundamentals
-- Microsoft Entra ID fundamentals
-- Microsoft Intune fundamentals
-- Networking, DNS, DHCP, TCP/IP, and Wi-Fi
+- Microsoft 365
+- Microsoft Entra ID
+- Microsoft Intune
+- Networking (DNS, DHCP, TCP/IP, Wi-Fi)
 - Hardware and software troubleshooting
 - Ticket documentation and escalation
-- Service desk troubleshooting methodology
-- AWS cloud fundamentals
-- Git and GitHub documentation
+- Service Desk troubleshooting methodology
+- AWS Cloud Fundamentals
+- Git and GitHub
 
-## Repository Structure
+---
 
-- `notes/` contains the daily learning and lab documentation
-- `labs/` contains hands-on lab files and supporting materials
-- `screenshots/` contains sanitized evidence of completed work
-- `windows/` contains Windows administration materials
-- `linux/` contains WSL and Linux exercises
-- `networking/` contains networking labs and troubleshooting notes
-- `active-directory/` contains Active Directory lab materials
-- `powershell/` contains PowerShell exercises
-- `microsoft-365/` contains Microsoft cloud support materials
-- `aws/` contains cloud fundamentals work
-- `scripts/` contains reusable scripts and automation files
-- `interview-prep/` contains technical interview preparation
-- `resources/` contains links to free learning resources
+# Repository Structure
 
-## Documentation Standard
+- `company/` — Northstar Solutions company documentation
+- `days/` — Daily support shifts, labs, and ticket documentation
+- `labs/` — Hands-on lab exercises and supporting materials
+- `windows/` — Windows administration notes
+- `linux/` — Ubuntu and WSL exercises
+- `networking/` — Networking labs and troubleshooting
+- `active-directory/` — Active Directory documentation and labs
+- `microsoft-365/` — Microsoft 365 support exercises
+- `powershell/` — PowerShell commands and scripting
+- `aws/` — AWS Cloud Fundamentals
+- `scripts/` — Reusable scripts and automation
+- `screenshots/` — Sanitized screenshots demonstrating completed work
+- `templates/` — Documentation templates
+- `notes/` — Reference notes and study materials
 
-Each completed session will document:
+---
 
-- The objective
+# Documentation Standard
+
+Each completed learning session includes:
+
+- Learning objectives
 - Technologies used
-- Tasks completed
+- Hands-on tasks completed
 - Commands and procedures used
-- Troubleshooting performed
-- What I learned
-- How the topic applies to enterprise IT
+- Troubleshooting process
+- Resolution and outcomes
 - Skills demonstrated
-- Screenshots or evidence
-- Interview preparation
-- Reflection and next steps
+- Supporting screenshots (when applicable)
+- Professional documentation
+- Key takeaways and next steps
 
-## Professional Background
+---
 
-I am building on extensive experience in client support, multi-location operations, sensitive-data handling, SLA-driven service, troubleshooting, compliance, crisis management, and user de-escalation.
+# Skills Being Developed
 
-This lab adds hands-on technical experience to those transferable professional skills.
+- Windows Administration
+- Enterprise Troubleshooting
+- Active Directory
+- Microsoft 365
+- Microsoft Entra ID
+- Networking Fundamentals
+- PowerShell
+- Technical Documentation
+- Customer Support
+- Linux Administration
+- Git & GitHub
 
-## Current Status
+---
 
-Program setup is in progress. Daily lab documentation will be added as each session is completed.
+# Professional Background
+
+Before beginning this lab, I spent more than 15 years in customer-facing roles involving troubleshooting, SLA-driven service, sensitive information handling, multi-location operations, compliance, coaching, and conflict resolution.
+
+This project is designed to complement that professional experience by building the technical skills required for a career in Enterprise IT Support.
+
+---
+
+# Current Status
+
+- ✅ Repository established
+- ✅ Northstar Solutions enterprise environment documented
+- ✅ Learning framework complete
+- 🚀 Hands-on support scenarios and lab documentation are in progress
